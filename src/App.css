@@ -1,0 +1,47 @@
+img {
+  width: 100%;
+}
+
+.thumb {
+  background-color: #ccc;
+  border-radius: 10px; 
+  height: 50px;
+  width: 50px;
+  overflow: hidden;
+}
+
+.video-card {
+  background: #fff;
+  padding: 15px;
+  border-radius: 20px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 15px;
+}
+
+.video-card h4, 
+.video-card p {
+  margin: 0;
+}
+
+.video-card p {
+  font-size: 12px;
+}
+
+.video-list {
+  padding: 15px;
+  max-width: 500px;
+  margin: 0 auto;
+  background-color: #efefef
+}
+
+.video-list h3 {
+  margin-bottom: 15px;
+}
+
+.vlist-items {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
